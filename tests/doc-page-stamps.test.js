@@ -34,7 +34,7 @@ test("every public doc page stamp matches its sitemap lastmod", async () => {
     "/ai-website-chatbot-for-small-business": { src: worker, anchor: "# AI website chatbot for small business that answers from your own site" },
     "/privacy": { src: worker, anchor: "# Site Rep Privacy and Data Handling" },
     "/terms": { src: worker, anchor: "# Site Rep Terms" },
-    "/honesty": { src: worker, anchor: "# The chatbot that says when it does not know" },
+    "/honesty": { src: worker, anchor: "# The source-backed chatbot that says when it does not know" },
     "/vs": { src: worker, anchor: "# Site Rep comparisons" },
     "/docs/install": { src: installRecipes, anchor: "# Install Site Rep Docs Mode" },
   };

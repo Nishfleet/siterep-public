@@ -9,7 +9,7 @@ colors:
   ink: "#111614"
   ink-soft: "#26312d"
   muted: "#5c665f"
-  green: "#1f8f5f"
+  green: "#1b8055"
   green-dark: "#126342"
   green-wash: "#f2fbf5"
   green-mid: "#b7ebcf"
@@ -156,7 +156,7 @@ with it, and `tests/design-md-tokens.test.js` fails when they drift.
 | `ink` | `#111614` | headings and body text |
 | `ink-soft` | `#26312d` | dense console text |
 | `muted` | `#5c665f` | secondary text |
-| `green` | `#1f8f5f` | primary action fill, success |
+| `green` | `#1b8055` | primary action fill, success |
 | `green-dark` | `#126342` | pressed/hover green, green text on wash |
 | `green-wash` | `#f2fbf5` | success bands |
 | `blue` | `#315ff4` | links, eyebrows, focus outline |

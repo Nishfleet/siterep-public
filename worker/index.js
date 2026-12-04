@@ -493,6 +493,17 @@ Both Site Rep and CustomGPT answer visitors using only your own content and show
 - Every unanswered question becomes a private follow-up item, and it can become a lead when the visitor leaves contact details.
 - Public trust notes on the [trust page](/trust) list confirmed behavior and what is not included today.
 
+## At a glance
+
+| Compared | Site Rep | CustomGPT |
+| --- | --- | --- |
+| Pricing | Exact local total, tax included, before payment | Standard $99/month, Premium $499/month |
+| Free start | 50 source-backed answers, no card, no time limit | 7-day free trial |
+| Answers cite sources | Yes | Yes |
+| Best for | One small-business website | Many bots, large document volumes, API access |
+
+Competitor figures as of October 2026; see the pricing note below.
+
 ## Where CustomGPT may fit better
 
 - If you need many separate bots, very large document volumes, or API access to embed retrieval into your own app, CustomGPT is built for that scale.
@@ -541,6 +552,17 @@ Site Rep and Chatbase both train a chatbot on your content and embed it on your 
 - A free start that stays put: Site Rep's 50 free answers have no time limit, and unanswered handoffs never count against them. Chatbase's pricing page now lists paid plans only, from Hobby at $40/month with 700 message credits and a 7-day trial, and no longer lists a free plan (as of October 2026 — see chatbase.co/pricing).
 - Source-backed handoff: every Site Rep answer shows its source, and a question your pages don't cover becomes private follow-up instead of a guess. It can become a lead when the visitor leaves contact details.
 - Public trust notes on the [trust page](/trust) separate confirmed controls from what is not included today.
+
+## At a glance
+
+| Compared | Site Rep | Chatbase |
+| --- | --- | --- |
+| Pricing | Exact local total before payment; Starter includes 1,000 replies | Message credits, from Hobby at $40/month for 700 credits |
+| Free start | 50 source-backed answers, no card, no time limit | 7-day trial, no free plan listed |
+| Unanswered questions | Private follow-up, can become a lead | Not compared here |
+| Best for | One focused website rep | Wide model menu, multi-channel, high-volume credits |
+
+Competitor figures as of October 2026; see the pricing note below.
 
 ## Where Chatbase may fit better
 
@@ -591,6 +613,17 @@ Intercom is a full customer-service platform and Fin is its AI agent. Site Rep i
 - Source-backed handoff: Site Rep answers only from your approved pages, shows the source, and turns a missing answer into private follow-up. It can become a lead when the visitor leaves contact details.
 - Public trust notes on the [trust page](/trust).
 
+## At a glance
+
+| Compared | Site Rep | Intercom Fin |
+| --- | --- | --- |
+| Pricing | Exact local total before payment | Fin from $0.99 per outcome, plus seats at $29, $85 or $132 per month |
+| Free start | 50 source-backed answers, no card, no time limit | Not compared here |
+| Answers from your content | Yes, with the source shown | Yes |
+| Best for | A source-backed front desk for a small business | A full help desk with human inbox, ticketing and SLAs |
+
+Competitor figures as of October 2026; see the pricing note below.
+
 ## Where Intercom may fit better
 
 - If you need a full help desk — human inbox, ticketing, SLAs, omnichannel support, and a large agent team — Intercom does far more than Site Rep, and Fin plugs into that stack.
@@ -639,6 +672,17 @@ Tidio is a live-chat and automation suite, and Lyro is its AI agent add-on. Site
 - When Site Rep's free answers run out, the rep keeps capturing visitor emails instead of going quiet, so you never lose a lead during a busy stretch. Tidio lists the first 50 Lyro AI Agent conversations as free for life, then paid quota upgrades from 50 to 1,000 conversations.
 - Source-backed handoff: every answer shows its source, and a missing answer becomes private follow-up. It can become a lead when the visitor leaves contact details.
 - Public trust notes on the [trust page](/trust) separate confirmed controls from what is not included today.
+
+## At a glance
+
+| Compared | Site Rep | Tidio Lyro |
+| --- | --- | --- |
+| Pricing | Exact local total before payment | Plans from Free to Premium, with monthly Lyro conversation limits |
+| Free start | 50 source-backed answers, no time limit | First 50 Lyro conversations free for life |
+| After the free allowance | Keeps capturing visitor emails | Paid quota upgrades from 50 to 1,000 conversations |
+| Best for | Cited website answers with lead capture | Live human chat, marketing flows and a broader suite |
+
+Competitor figures as of October 2026; see the pricing note below.
 
 ## Where Tidio may fit better
 
@@ -691,6 +735,17 @@ WebSpeaker positions itself as an AI answer layer for B2B SaaS teams with docs a
 - Source-backed handoff: every Site Rep answer shows its source, and a question your pages do not cover becomes private follow-up instead of a guess. It can become a lead when the visitor leaves contact details.
 - Public trust notes on the [trust page](/trust) separate confirmed controls from what is not included today.
 
+## At a glance
+
+| Compared | Site Rep | WebSpeaker |
+| --- | --- | --- |
+| Pricing | Exact local total, tax included, before payment | EUR tiers: Starter 15, Growth 79, Scale 279 per month |
+| Free start | 50 source-backed answers, no card, no time limit | 100 AI messages, 1 project, 1 seat |
+| Answers cite sources | Yes | Yes |
+| Best for | One small-business website | B2B SaaS docs and help centers, multiple projects |
+
+Competitor figures as of October 2026; see the pricing note below.
+
 ## Where WebSpeaker may fit better
 
 - If you are a B2B SaaS team with docs and a help center, want visitors to get answers in their own language, need multiple projects and team seats, or want a search-box-plus-chat answer layer, WebSpeaker is built for that shape.
@@ -739,6 +794,17 @@ Site Rep and Chatling both train a chatbot on your content and embed it on your 
 - A free start that stays put: Site Rep's 50 free answers have no time limit, and the rep keeps capturing visitor emails after they run out. Chatling's Free plan includes 200 AI credits per month, 1 AI agent, 1 seat, and a 500,000-character knowledge base, with credits consumed per AI message depending on the model (as of October 2026 — see chatling.ai/pricing).
 - Source-backed handoff: every Site Rep answer shows its source, and a question your pages do not cover becomes private follow-up instead of a guess. It can become a lead when the visitor leaves contact details.
 - Public trust notes on the [trust page](/trust) separate confirmed controls from what is not included today.
+
+## At a glance
+
+| Compared | Site Rep | Chatling |
+| --- | --- | --- |
+| Pricing | Exact local total, tax included, before payment | AI-credit plans: Starter $25, Growth $75, Scale $295 per month |
+| Free start | 50 source-backed answers, no card, no time limit | 200 AI credits per month |
+| Unanswered questions | Private follow-up, can become a lead | Not compared here |
+| Best for | Honest, cited answers for one website | Model menu, multiple agents, API, high-volume credits |
+
+Competitor figures as of October 2026; see the pricing note below.
 
 ## Where Chatling may fit better
 
@@ -789,7 +855,7 @@ title: Can Site Rep guess? | The source-backed honesty check
 description: Site Rep answers only from your approved pages and asks for follow-up when source backing is missing. Here is the source-backed policy, the live test, and how to reproduce it yourself.
 ---
 
-# The chatbot that says when it does not know
+# The source-backed chatbot that says when it does not know
 
 Last updated: 2026-08-22.
 
@@ -911,7 +977,7 @@ const TRUST_PAGES = {
   },
   "/honesty": {
     title: "The source-backed honesty check",
-    description: "Site Rep answers only from your approved pages and asks for follow-up when source backing is missing. Here is the source-backed policy, the live test, and how to reproduce it.",
+    description: "Site Rep answers only from your approved pages and asks for follow-up when sources are missing. See the policy, the live test, and how to rerun it.",
     markdown: renderHonestyMarkdown,
   },
   "/docs/install": {
@@ -1160,6 +1226,10 @@ const workerHandler = {
   async fetch(request, env, ctx) {
     try {
       const url = new URL(request.url);
+      if (url.hostname === "www.siterep.net" && (request.method === "GET" || request.method === "HEAD") && !url.pathname.startsWith("/api/")) {
+        url.hostname = "siterep.net";
+        return withSecurityHeaders(Response.redirect(url.toString(), 301));
+      }
       if (request.method === "OPTIONS") {
         const response = new ApiResponse();
         if (!setCors(response, request, env)) {
@@ -1449,6 +1519,8 @@ function renderTrustPageHtml(page) {
       pre{background:#111614;color:white;border-radius:8px;overflow:auto;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}
       code{font-family:"SFMono-Regular",Consolas,monospace;font-size:.88rem;white-space:pre-wrap;overflow-wrap:anywhere}
       ul{padding-left:20px}
+      table{border-collapse:collapse;width:100%;margin:12px 0 20px;font-size:15px}
+      th,td{border-bottom:1px solid #dde3e8;padding:8px 10px;text-align:left;vertical-align:top}
       .host-jump{background:#eef4f0;border:1px solid #d5e3da;border-radius:8px;padding:12px 16px;margin:18px 0 4px;font-size:.95rem;line-height:1.9}
       .host-jump a{white-space:nowrap}
       footer{margin-top:28px;color:#5c665f;font-size:.95rem}
@@ -1479,12 +1551,25 @@ function markdownBodyToHtml(markdown) {
   const parts = [];
   let list = [];
   let paragraph = [];
+  let table = [];
   let codeFence = "";
   let codeLines = [];
   const flushList = () => {
     if (list.length) {
       parts.push(`<ul>${list.map((item) => `<li>${renderInlineHtml(item)}</li>`).join("")}</ul>`);
       list = [];
+    }
+  };
+  const tableCells = (row) => row.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim());
+  const flushTable = () => {
+    if (table.length) {
+      const [head, , ...body] = table.map(tableCells);
+      const headHtml = head.map((cell) => `<th scope="col">${renderInlineHtml(cell)}</th>`).join("");
+      const bodyHtml = body
+        .map(([first, ...rest]) => `<tr><th scope="row">${renderInlineHtml(first)}</th>${rest.map((cell) => `<td>${renderInlineHtml(cell)}</td>`).join("")}</tr>`)
+        .join("");
+      parts.push(`<table><thead><tr>${headHtml}</tr></thead><tbody>${bodyHtml}</tbody></table>`);
+      table = [];
     }
   };
   const flushParagraph = () => {
@@ -1518,6 +1603,13 @@ function markdownBodyToHtml(markdown) {
       codeLines.push(line);
       continue;
     }
+    if (line.startsWith("|")) {
+      flushParagraph();
+      flushList();
+      table.push(line);
+      continue;
+    }
+    flushTable();
     if (!line.trim()) {
       flushParagraph();
       flushList();
@@ -1543,6 +1635,7 @@ function markdownBodyToHtml(markdown) {
   }
   flushParagraph();
   flushList();
+  flushTable();
   flushCode();
   return parts.join("");
 }
